@@ -9,6 +9,7 @@ import { errorHandler } from './middleware/errorHandler';
 import { config } from './config';
 
 export const app = express();
+app.set('trust proxy', 1);
 
 // ========================================
 // SECURITY HEADERS
